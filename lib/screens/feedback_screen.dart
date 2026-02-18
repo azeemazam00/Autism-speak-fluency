@@ -30,6 +30,7 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
     'https://api-inference.huggingface.co/models/gpt2',
   ];
 
+  static const String hfToken = 'REDACTED';
   int currentModelIndex = 0;
 
   @override
