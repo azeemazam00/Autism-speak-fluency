@@ -1,0 +1,70 @@
+name: autism_speak_fluency
+description: "A Flutter app to help individuals with autism improve speech fluency and communication."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  local_auth: ^2.1.8
+  # ---------------- UI & STATE MANAGEMENT ----------------
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+
+  # ---------------- LOCAL STORAGE ----------------
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+
+  # ---------------- FIREBASE SERVICES ----------------
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.6.0
+  firebase_storage: ^12.4.0
+  firebase_analytics: ^11.3.1
+
+  # ---------------- SPEECH & AUDIO ----------------
+  speech_to_text: ^7.3.0        # User speech input
+  flutter_tts: ^4.2.3           # Male / Female voice output
+  audioplayers: ^5.2.1          # Pre-recorded therapy voices (MP3)
+
+  # ---------------- NETWORKING ----------------
+  http: ^1.6.0                  # REST APIs (Dialogflow / AI)
+  web_socket_channel: ^3.0.1
+
+  # ---------------- UTILITIES ----------------
+  intl: ^0.20.2
+  uuid: ^4.5.2                  # Session IDs for chatbot
+  json_annotation: ^4.9.0
+
+  # ---------------- AI / NLP ----------------
+  google_generative_ai: ^0.4.7  # AI responses (safe stable version)
+
+intl: ^0.19.0
+shared_preferences: ^2.2.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.10
+  json_serializable: ^6.11.3
+  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+  
+    - assets/images/
+    - assets/audio/                  # male / female therapy voices
+    - assets/articulation/           # articulation exercise sounds
+    - assets/autism-speak-fluency-7e289001b072.json
+    - assets/sentences.json

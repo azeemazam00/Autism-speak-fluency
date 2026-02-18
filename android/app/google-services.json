@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398497818410",
+    "project_id": "autism-speak-fluency-65f14",
+    "storage_bucket": "autism-speak-fluency-65f14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398497818410:android:26859b3480454275f1e053",
+        "android_client_info": {
+          "package_name": "com.example.autism_speak_fluency"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4in6zPdr0l6kFGOFl4XG12eGABS3C3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
