@@ -46,3 +46,6 @@ app.*.map.json
 
 
 lib/secrets.dart
+# Google Cloud Service Account Credentials
+assets/autism-speak-fluency-*.json
+firebase.json

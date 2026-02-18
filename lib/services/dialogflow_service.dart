@@ -3,9 +3,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:uuid/uuid.dart';
+import '../secrets.dart';
 
 class DialogflowService {
-  static const String _apiKey = 'REDACTED';
+  static String get _apiKey => huggingFaceToken;
   static const String _projectId = 'autism-speak-fluency';
   static const String _languageCode = 'en-US';
   static const String _apiUrl = 'https://dialogflow.googleapis.com/v2';

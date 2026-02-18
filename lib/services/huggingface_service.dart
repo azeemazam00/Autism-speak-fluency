@@ -1,9 +1,10 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
+import '../secrets.dart';
 
 class HuggingFaceService {
   // Simple local AI that doesn't require external APIs
-  static const String _apiKey = 'REDACTED';
+  static String get _apiKey => huggingFaceToken;
 
   Future<bool> testConnection() async {
     // For local AI, we're always "connected"

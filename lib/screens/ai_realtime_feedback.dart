@@ -4,10 +4,11 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:speech_to_text/speech_to_text.dart' as stt;
 import 'package:http/http.dart' as http;
+import '../secrets.dart';
 
 // UPDATED AI Service with GUARANTEED working models for FYP
 class WorkingAIService {
-  static const String hfToken = 'REDACTED';
+  static String get hfToken => huggingFaceToken;
 
   // GUARANTEED WORKING MODELS - These are verified to exist
   static final List<Map<String, dynamic>> workingModels = [
