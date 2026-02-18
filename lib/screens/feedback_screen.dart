@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:http/http.dart' as http;
+import '../secrets.dart';
 
 class FeedbackScreen extends StatefulWidget {
   const FeedbackScreen({super.key});
@@ -30,7 +31,7 @@ class _FeedbackScreenState extends State<FeedbackScreen> {
     'https://api-inference.huggingface.co/models/gpt2',
   ];
 
-  static const String hfToken = 'REDACTED';
+  static String get hfToken => huggingFaceToken;
   int currentModelIndex = 0;
 
   @override
